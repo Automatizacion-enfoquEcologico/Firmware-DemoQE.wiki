@@ -19,24 +19,37 @@ Mediante la Domótica cualquier casa puede convertirse a un hogar verde y contro
 
 Lista de sensores a utilizar:
 
-+1- Sensor de efecto Hall.
-+2- LM35.
-+1- Foto resistencia.
-+1- Higrometro  HL-69.
-+1- Sensor de movimiento (PIR).
+1- Sensor de efecto Hall.
+
+2- LM35.
+
+1- Foto resistencia.
+
+1- Higrometro  HL-69.
+
+1- Sensor de movimiento (PIR).
+
 1- Sensor magnético REED.
+
 1- Sensor de Caudal de una pulgada FS400A. (Simulado en caso de no conseguirlo).
 
  Modulo inteligente para interiores (DemoQE).
+
  Modulo inteligente secundario o esclavo, para exteriores (Arduino en este caso).
 
  Sensor de temperatura.
+
  Sensor de movimiento.
 
  Medidor de potencia consumida por el hogar (tomada de la línea principal).
+
  Medidor de flujo de agua.
+
  Higrometro.
+
  Sensor de luz.
+
  Sistema de riego.
+
  Sensor magnético o Reed Switch.
  
