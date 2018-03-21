@@ -15,14 +15,15 @@ La domótica es un paradigma tecnológico adaptable y crucial para el medio ambi
 
 Mediante la Domótica cualquier casa puede convertirse a un hogar verde y controlable desde cualquier lugar, además de ahorrar dinero a largo plazo. 
 
-“Pregúntate si lo que estás haciendo hoy, te llevará a donde quieres llegar mañana”. Walt Disney (1901-1966) .
+“Pregúntate si lo que estás haciendo hoy, te llevará a donde quieres llegar mañana”. Walt Disney (1901-1966).
+
 Lista de sensores a utilizar:
 
-1- Sensor de efecto Hall.
-2- LM35.
-1- Foto resistencia.
-1- Higrometro  HL-69.
-1- Sensor de movimiento (PIR).
++1- Sensor de efecto Hall.
++2- LM35.
++1- Foto resistencia.
++1- Higrometro  HL-69.
++1- Sensor de movimiento (PIR).
 1- Sensor magnético REED.
 1- Sensor de Caudal de una pulgada FS400A. (Simulado en caso de no conseguirlo).
 
