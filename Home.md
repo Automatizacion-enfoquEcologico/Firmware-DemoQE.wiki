@@ -42,19 +42,62 @@ Lista de sensores a utilizar:
 
  *Aplicación PC*:
 
-  -**Descripción**:
+  - **Descripción**:
 
    En este módulo se implementa la aplicación de PC, la cual se encarga de comunicarse con el microprocesador y obtener la 
    información de los sensores, a partir de aquí la misma sigue un algoritmo que automatiza la acciones de salida 
    dependiendo de las entradas que este recibe, toda la información relevante para el usuario e mostrada atreves de una 
    interfaz gráfica.
 
-  -**Librerías utilizadas**:
+  - **Librerías utilizadas**:
 
-   - [Pyserial]: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
+    - Pyserial: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
     contenidas dentro de ella se realizó todo el manejo de los datos adquiridos con el microprocesador.
   
-   - [Time]: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
+    - Time: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
   
-   - [Pygame]: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
+    - Pygame: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
+
+  - **Funcionamiento**:
+
+    La aplicación se basa en una máquina de estados:
+
+    - Recepción: Este estado se encarga de recibir 9 bytes provenientes del microcontrolador, estos bytes siguen el 
+    siguiente protocolo de comunicación y cuentan con la información de los sensores. Se decodifica el protocolo y se 
+    cambia el estado a  Usuario.
+        
+    - Enviar: Una vez tomada las decisiones ya sea por el usuario, por el modo ecológicos, se procede a modificarlas salidas del sistema para ello se implementó este estado donde se establece comunicación PC microprocesador, y se envían los estados de las salidas.
+
+     ![Protocolo de comunicación](https://github.com/Automatizacion-enfoquEcologico/Firmware-DemoQE/blob/master/Imagenprotocolopc-demo.png)
+  
+    - Usuario: En este estado se define el comportamiento del sistema tanto en modo automático (ecológico), como en modo manual.  Dependiendo del modo de trabajo del sistema (Modo manual o ecológico) el usuario podrá modificar las salidas del sistema su antojo. Una vez es modificada alguna salida del sistema 
+
+    - Interfaz de usuario: La implementación de esta se encuentra dentro del ciclo principal de la máquina de estados, se basa en la superposición de imágenes creadas previamente para realizar las animaciones. Las mismas se actualizan a medida que ocurren cambios en las entradas y salidas del sistema.     
+
+    ![Interfaz](https://github.com/Automatizacion-enfoquEcologico/Firmware-DemoQE/blob/master/interfaz%20de%20usuario.png)
+
+ *Firmware-DemoQE*:
+
+  - Descripción: 
+
+   Programa en C que ejecuta un microcontrolador MC9S08QE128 de FREESCALE. Este microcontrolador se utiliza como modulo 
+   central a nivel de capa física y enlace del sistema, es maestro para la comunicación con el módulo externo por lo que 
+   recopila información de sensores tanto conectados directamente como externos, realiza la activación de actuadores y 
+   prepara los datos para ser enviados a la GUI.
+
+   Está configurado para ser un módulo interno del hogar, utiliza comunicación serial para comunicación con esclavo y PC.
+
+  - Entradas:
+
+    +  2 sensores de temperatura analógicos. 
+    +  Sensor de caudal FS400A, configurado como interrupción externa.
+    +  Sensor de movimiento PIR.
+    +  Sensor inductivo digital para apertura de puertas.
+
+  - Salidas:
+  
+    + PWM para control de luces.
+    + Digital para control de encendido de aire acondicionado.
+
+
 
