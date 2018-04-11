@@ -51,10 +51,10 @@ Lista de sensores a utilizar:
 
   -**Librerías utilizadas**:
 
-   -[Pyserial]: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
+   - [Pyserial]: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
     contenidas dentro de ella se realizó todo el manejo de los datos adquiridos con el microprocesador.
   
-   -[Time]: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
+   - [Time]: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
   
-   -[Pygame]: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
+   - [Pygame]: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
 
