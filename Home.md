@@ -33,23 +33,25 @@ Lista de sensores a utilizar:
 
 1- Sensor de Caudal de una pulgada FS400A. (Simulado en caso de no conseguirlo).
 
- Modulo inteligente para interiores (DemoQE).
+ Microporcesador
+ -Modulo inteligente para interiores (DemoQE).
 
- Modulo inteligente secundario o esclavo, para exteriores (Arduino en este caso).
+ -Modulo inteligente secundario o esclavo, para exteriores (Arduino en este caso).
 
- Sensor de temperatura.
+ ##Implementación y construcción del sistema:
 
- Sensor de movimiento.
+ *Aplicación PC*:
+  -**Descripción**:
+   En este módulo se implementa la aplicación de PC, la cual se encarga de comunicarse con el microprocesador y obtener la 
+   información de los sensores, a partir de aquí la misma sigue un algoritmo que automatiza la acciones de salida 
+   dependiendo de las entradas que este recibe, toda la información relevante para el usuario e mostrada atreves de una 
+   interfaz gráfica.
 
- Medidor de potencia consumida por el hogar (tomada de la línea principal).
+  -**Librerías utilizadas**:
+   -Pyserial: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
+    contenidas dentro de ella se realizó todo el manejo de los datos adquiridos con el microprocesador.
+  
+   -Time: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
+  
+   -Pygame: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
 
- Medidor de flujo de agua.
-
- Higrometro.
-
- Sensor de luz.
-
- Sistema de riego.
-
- Sensor magnético o Reed Switch.
- 
