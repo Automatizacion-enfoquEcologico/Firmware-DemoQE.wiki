@@ -38,20 +38,23 @@ Lista de sensores a utilizar:
 
  -Modulo inteligente secundario o esclavo, para exteriores (Arduino en este caso).
 
- ##Implementación y construcción del sistema:
+ ## Implementación y construcción del sistema:
 
  *Aplicación PC*:
+
   -**Descripción**:
+
    En este módulo se implementa la aplicación de PC, la cual se encarga de comunicarse con el microprocesador y obtener la 
    información de los sensores, a partir de aquí la misma sigue un algoritmo que automatiza la acciones de salida 
    dependiendo de las entradas que este recibe, toda la información relevante para el usuario e mostrada atreves de una 
    interfaz gráfica.
 
   -**Librerías utilizadas**:
-   -Pyserial: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
+
+   -[Pyserial]: Esta librería fue utilizada para comunicar la aplicación con el microprocesador, con las funciones 
     contenidas dentro de ella se realizó todo el manejo de los datos adquiridos con el microprocesador.
   
-   -Time: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
+   -[Time]: Con esta librería se controlan los tiempos de automatización dentro de la aplicación.
   
-   -Pygame: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
+   -[Pygame]: Con esta librería se implementó la interfaz gráfica de la aplicación de PC:
 
