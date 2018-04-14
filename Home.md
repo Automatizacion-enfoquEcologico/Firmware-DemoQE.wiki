@@ -121,11 +121,11 @@ Contiene el programa en C++ que ejecuta el modulo externo (Arduino UNO) configur
     +  Digital Higrometro.
     +  2 Digitales, para obtener tres niveles de intensidad de luz.
 
-  - Salidas:
+- Salidas:
   
     + Digital, activación de válvula para riego.
 
-Maquina de estados:
+    Maquina de estados:
 
 ![](https://github.com/Automatizacion-enfoquEcologico/Firmware-DemoQE/blob/master/maquina%20de%20estados%20arduino.png)
 
