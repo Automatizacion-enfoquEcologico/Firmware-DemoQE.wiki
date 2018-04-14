@@ -95,6 +95,8 @@ Lista de sensores a utilizar:
 
 
 
+
+
   - Entradas:
 
     +  2 sensores de temperatura analógicos. 
