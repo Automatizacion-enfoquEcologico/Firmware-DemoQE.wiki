@@ -93,9 +93,10 @@ Lista de sensores a utilizar:
   - Maquina de estados:
     Se implementaron dos maquinas de estados funcionando en paralelo, una para la recepción desde la aplicación de escritorio y actualización de salidas y otra encargada de la comunicación con el modulo externo y lectura de sensores, estas se muestran a continuación:
 
+![](https://github.com/Automatizacion-enfoquEcologico/Firmware-DemoQE/blob/master/maquina%20de%20estado%20demoQE.png)
 
-
-
+    Recepción:
+![](https://github.com/Automatizacion-enfoquEcologico/Firmware-DemoQE/blob/master/maquina%20de%20estados%20Recepion%20demoQE.png)
 
   - Entradas:
 
