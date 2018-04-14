@@ -90,6 +90,11 @@ Lista de sensores a utilizar:
 
    Está configurado para ser un módulo interno del hogar, utiliza comunicación serial para comunicación con esclavo y PC.
 
+  - Maquina de estados:
+    Se implementaron dos maquinas de estados funcionando en paralelo, una para la recepción desde la aplicación de escritorio y actualización de salidas y otra encargada de la comunicación con el modulo externo y lectura de sensores, estas se muestran a continuación:
+
+
+
   - Entradas:
 
     +  2 sensores de temperatura analógicos. 
@@ -106,7 +111,7 @@ Lista de sensores a utilizar:
 
   - Descripción:
 
-    En este modulo se encuentra la impelemnetacion de la instrumentacion de todos los circuitos utilizados durante el 
+    En este modulo se encuentra la implementacion de la instrumentación de todos los circuitos utilizados durante el 
     proyecto.
     
   - Sensores: 
