@@ -110,6 +110,25 @@ Lista de sensores a utilizar:
     + PWM para control de luces.
     + Digital para control de encendido de aire acondicionado.
 
+*Firmware-Arduino (Modulo exterior)*:
+
+  - Descripción:
+Contiene el programa en C++ que ejecuta el modulo externo (Arduino UNO) configurado como esclavo. Este módulo está diseñado con el objetivo de tener un subsistema para capturar data del ambiente en el exterior del hogar, para ser transmitida al módulo central en el interior del hogar con un solo enlace mediante comunicación serial a 9600baudios.
+
+- Entradas:
+
+    +  Analógica para medición de potencia consumida. 
+    +  Digital Higrometro.
+    +  2 Digitales, para obtener tres niveles de intensidad de luz.
+
+  - Salidas:
+  
+    + Digital, activación de válvula para riego.
+
+Maquina de estados:
+
+![](https://github.com/Automatizacion-enfoquEcologico/Firmware-DemoQE/blob/master/maquina%20de%20estados%20arduino.png)
+
  *Hardware*:
 
   - Descripción:
